@@ -48,6 +48,15 @@ runs:
         npm ci --ignore-scripts --no-audit --no-fund
         node --test cache.test.mjs
       shell: bash
+    - name: Restore rendered documents
+      id: html-cache
+      uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      continue-on-error: true
+      with:
+        path: ${{ runner.temp }}/html-cache
+        key: ormos-html-v1-${{ runner.os }}-${{ github.sha }}
+        restore-keys: ormos-html-v1-${{ runner.os }}-
+
     - name: Restore Pagefind cache
       id: pagefind-cache
       uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
@@ -60,6 +69,17 @@ runs:
       uses: ./.github/actions/build-site/pages
       env:
         PAGEFIND_CACHE_VERSION: ${{ hashFiles('node_modules/.bin/pagefind-ormos') }}
+    - name: Save rendered documents
+      if: >-
+        ${{ success() && github.event_name == 'push' && github.ref == 'refs/heads/main'
+        && steps.html-cache.outputs.cache-hit != 'true'
+        && steps.html-cache.outputs.cache-primary-key != '' }}
+      uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      continue-on-error: true
+      with:
+        path: ${{ runner.temp }}/html-cache
+        key: ${{ steps.html-cache.outputs.cache-primary-key }}
+
     - name: Save Pagefind cache
       if: >-
         ${{ success() && github.event_name == 'push' && github.ref == 'refs/heads/main'

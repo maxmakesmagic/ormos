@@ -16,6 +16,20 @@ uv run --locked python -m http.server 8000 --directory ../ormos-site
 
 Open [the local site](http://localhost:8000/). For each new build, choose a fresh output directory and use the same directory in the server command.
 
+## Reuse rendered pages
+
+Pass `--html-cache <directory>` to save the HTML and metadata for each Markdown document. Keep the cache outside the site and use a fresh output directory for each build. You can use both caches together.
+
+```sh
+uv run --locked ormos-build --output ../ormos-next --html-cache ../ormos-html --pagefind-cache ../ormos-search
+```
+
+Ormos uses Git’s file IDs for tracked documents that match the index. It reads the contents of edited and untracked files. The same command works outside a Git checkout.
+
+Changes to the renderer, templates or shared link maps invalidate all saved pages. Changes to an article’s inline images, videos or sealed pool affect only that article. Ormos rebuilds missing or damaged entries and always regenerates history links, navigation and redirects.
+
+Pull requests can read the cache from `main`. Only successful builds on `main` save it. The build log lists how many pages Ormos restored and how long it spent restoring and rendering pages.
+
 ## Reuse the search index
 
 CI uses the static [pagefind-ormos binary](https://github.com/maxmakesmagic/pagefind-ormos/releases) for full-text search. To use it locally on Linux x86-64, set `ORMOS_PAGEFIND_BINARY` to the path of the executable. Without it the builder uses Node.js. Title and transcript search always use Node.js.
