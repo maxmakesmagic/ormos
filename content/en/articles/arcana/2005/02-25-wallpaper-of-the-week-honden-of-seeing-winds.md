@@ -83,11 +83,11 @@ This week's desktop wallpaper is the blue legendary enchantment from *Champions 
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://web.archive.org/web/20050225000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_HondenofSeeingWinds_1280x960.jpg&amp;origin=mtgcom_arcana_765"><img alt="Honden of Seeing Winds (1280x960)" src="https://i.ormos.uk/24/60/2460f749f3e6af40d6aea7a6c7b68dfdbb010d260ae60a35b9f014fa53a98443.jpg"></a>
+    <a href="https://i.ormos.uk/f2/3a/f23ac03d298fb5f1e91f9eb2f3323cf13903d6724c7577508b9d9b48e9e7b280.jpg"><img alt="Honden of Seeing Winds (1280x960)" src="https://i.ormos.uk/24/60/2460f749f3e6af40d6aea7a6c7b68dfdbb010d260ae60a35b9f014fa53a98443.jpg"></a>
     <ul>
-      <li><a href="https://web.archive.org/web/20050225000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_HondenofSeeingWinds_1280x960.jpg&amp;origin=mtgcom_arcana_765">1280x960 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20050225000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_HondenofSeeingWinds_1024x768.jpg&amp;origin=mtgcom_arcana_765">1024x768 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20050225000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_HondenofSeeingWinds_800x600.jpg&amp;origin=mtgcom_arcana_765">800x600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/f2/3a/f23ac03d298fb5f1e91f9eb2f3323cf13903d6724c7577508b9d9b48e9e7b280.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/2b/cc/2bcc3ae3ad71127b9d22cb078b01c6b65baf02c6212ac29aec2a567d2597ccfe.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/0d/b5/0db5e4bf3a70a1fbd62b56a8e3f062f65bde3a9e169ad95b9c88eac05424cc9e.jpg">800x600 pixels</a></li>
     </ul>
   </figure>
   <figure class="card-frame"><img alt="Honden of Seeing Winds" src="https://i.ormos.uk/9c/e0/9ce03040f96c4f05b60c62ff54acdeea1520392148614fb0c3a059591bc20893.jpg"></figure>

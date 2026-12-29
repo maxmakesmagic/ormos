@@ -85,11 +85,11 @@ This week's desktop wallpaper is Kaja Foglio's **Silhouette** from *Legends*. En
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://web.archive.org/web/20050401000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Silhouette_1280x960.jpg&amp;origin=mtgcom_arcana_790"><img alt="Silhouette (1280x960)" src="https://i.ormos.uk/67/bd/67bda1955adbef13a60138a720ff47d6c51013daecadb07c3d89ed2fcb8eefd8.jpg"></a>
+    <a href="https://i.ormos.uk/59/c1/59c1b5a15deca467469db61473a88d3229a1bf75969763d0b49899c524ea5f1a.jpg"><img alt="Silhouette (1280x960)" src="https://i.ormos.uk/67/bd/67bda1955adbef13a60138a720ff47d6c51013daecadb07c3d89ed2fcb8eefd8.jpg"></a>
     <ul>
-      <li><a href="https://web.archive.org/web/20050401000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Silhouette_1280x960.jpg&amp;origin=mtgcom_arcana_790">1280x960 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20050401000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Silhouette_1024x768.jpg&amp;origin=mtgcom_arcana_790">1024x768 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20050401000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_Silhouette_800x600.jpg&amp;origin=mtgcom_arcana_790">800x600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/59/c1/59c1b5a15deca467469db61473a88d3229a1bf75969763d0b49899c524ea5f1a.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/b7/ca/b7ca15233e0aff6db43319aa1f99e15c5c6f2ef8d251e1c85075c1f62371e249.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/eb/80/eb80c13c40d94e2478af4ef2664879a3e85ba63ad693c5de7788cfc7b1b63d15.jpg">800x600 pixels</a></li>
     </ul>
   </figure>
   <figure class="card-frame"><img alt="Silhouette" src="https://i.ormos.uk/28/77/2877499dad7691a18af5d988f55e9225eace78f120ab4ccda7e6111ecb2b13d1.jpg"></figure>

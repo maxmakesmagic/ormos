@@ -65,7 +65,7 @@ This week's desktop wallpaper is the *Tempest* nonbasic land [Ancient Tomb](http
 
 ![](https://i.ormos.uk/50/a4/50a439bffad77149aedab6c8ece9ed19919ae9f386d2e298d2f7c74566bd298f.jpg)
 
-[1024x768](https://web.archive.org/web/20030829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_AncientTomb_1024x768.jpg)  
-[800x600](https://web.archive.org/web/20030829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_AncientTomb_800x600.jpg)
+[1024x768](https://i.ormos.uk/8c/25/8c259ec99a676fc99d9ce551ab427af1ee7a5b24afff299fa904daf702becaeb.jpg)\
+[800x600](https://i.ormos.uk/4b/c5/4bc5b3fd2b179156761afe44a8ad09f333cbe682c6c00a7acf894a328650efd9.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20030829000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

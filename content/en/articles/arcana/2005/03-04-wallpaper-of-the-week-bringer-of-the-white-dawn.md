@@ -83,11 +83,11 @@ This week's desktop wallpaper is *Fifth Dawn's* white Bringer, Kev Walker's **Br
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://web.archive.org/web/20050304000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_BringeroftheWhiteDawn_1280x960.jpg&amp;origin=mtgcom_arcana_770"><img alt="Bringer of the White Dawn (1280x960)" src="https://i.ormos.uk/4c/0d/4c0da711d9f3934376541d701d1f98de904472ba528cd7677a8474b3f49227fe.jpg"></a>
+    <a href="https://i.ormos.uk/21/dd/21dd5b76b1948d9e964f43e03239396562cf6276b2ab294e08da96941fd339d8.jpg"><img alt="Bringer of the White Dawn (1280x960)" src="https://i.ormos.uk/4c/0d/4c0da711d9f3934376541d701d1f98de904472ba528cd7677a8474b3f49227fe.jpg"></a>
     <ul>
-      <li><a href="https://web.archive.org/web/20050304000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_BringeroftheWhiteDawn_1280x960.jpg&amp;origin=mtgcom_arcana_770">1280x960 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20050304000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_BringeroftheWhiteDawn_1024x768.jpg&amp;origin=mtgcom_arcana_770">1024x768 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20050304000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_BringeroftheWhiteDawn_800x600.jpg&amp;origin=mtgcom_arcana_770">800x600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/21/dd/21dd5b76b1948d9e964f43e03239396562cf6276b2ab294e08da96941fd339d8.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/85/22/852256ff75e7f610d66cb1e02c757c589fd37479b54faeea7d66a5ee0693a7b6.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/75/89/75897853232eb28ccc98ff8524ca0cb3c466bc85abbfd096ce2ceec48ba0326e.jpg">800x600 pixels</a></li>
     </ul>
   </figure>
   <figure class="card-frame"><img alt="Bringer of the White Dawn" src="https://i.ormos.uk/ab/2b/ab2b6d692914d631a3056c5609bc5da33aaefa2e1ba870db9106b872c89c41cb.jpg"></figure>

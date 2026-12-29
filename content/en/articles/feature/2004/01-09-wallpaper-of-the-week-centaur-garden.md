@@ -65,8 +65,8 @@ This week's desktop wallpaper is John Avon's **[Centaur Garden](https://web.arch
 
 ![](https://i.ormos.uk/cf/b3/cfb33ca709e4c6b1c4c03853de2e40df79902d36b659b2671734ea989e269477.jpg)
 
-[1024x768 pixels](https://web.archive.org/web/20040109000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_CentaurGarden_1024x768.jpg)  
-[800x600 pixels](https://web.archive.org/web/20040109000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_CentaurGarden_800x600.jpg)
+[1024x768 pixels](https://i.ormos.uk/a7/4b/a74b2abde52266c57d0f647e818c9c52072cdff85723ccb1c49e5d9f6734d5e3.jpg)\
+[800x600 pixels](https://i.ormos.uk/06/0e/060e55ca26d47d4f7d325d5db19d5b1c82129e4cc4c05c67eed0e78b07955a25.jpg)
 
 ![Centaur Garden](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Centaur+Garden)
 

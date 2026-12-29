@@ -65,7 +65,7 @@ This week's desktop wallpaper is *Stronghold's* lush **[Sliver Queen](https://we
 
 ![](https://i.ormos.uk/e3/57/e3579fb25ce72f56f9fb22774f5ed7f3307a93468fc8cb5f9bd7ab8720334bce.jpg)
 
-[1024x768 pixels](https://web.archive.org/web/20031024000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_SliverQueen_1024x768.jpg)  
-[800x600 pixels](https://web.archive.org/web/20031024000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_SliverQueen_800x600.jpg)
+[1024x768 pixels](https://i.ormos.uk/a1/1a/a11ad408263ae6c04961395a4c20940b484d8304747d654602412688c81b819b.jpg)\
+[800x600 pixels](https://i.ormos.uk/64/cf/64cf7d5081affc54ba4092bb53a61124b991e83f5203491fa00a0b7ad13d7908.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20031024000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

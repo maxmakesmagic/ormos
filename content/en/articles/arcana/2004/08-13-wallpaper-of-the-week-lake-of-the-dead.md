@@ -83,11 +83,11 @@ This week's desktop wallpaper is Pete Venters's **Lake of the Dead** from the *A
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://web.archive.org/web/20040813000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_LakeoftheDead_1280x960.jpg&amp;origin=mtgcom_arcana_627"><img alt="Lake of the Dead (1280x960)" src="https://i.ormos.uk/60/07/6007dda827a0c4176a3c729e8858ce4d0f71eebcca9e34e2e93dc714c3422755.jpg"></a>
+    <a href="https://i.ormos.uk/c9/d5/c9d5bb327bab7f17482b9919b4715c1297f1f8557601af76678bc6507991dafd.jpg"><img alt="Lake of the Dead (1280x960)" src="https://i.ormos.uk/60/07/6007dda827a0c4176a3c729e8858ce4d0f71eebcca9e34e2e93dc714c3422755.jpg"></a>
     <ul>
-      <li><a href="https://web.archive.org/web/20040813000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_LakeoftheDead_1280x960.jpg&amp;origin=mtgcom_arcana_627">1280x960 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20040813000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_LakeoftheDead_1024x768.jpg&amp;origin=mtgcom_arcana_627">1024x768 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20040813000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_LakeoftheDead_800x600.jpg&amp;origin=mtgcom_arcana_627">800x600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/c9/d5/c9d5bb327bab7f17482b9919b4715c1297f1f8557601af76678bc6507991dafd.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/d1/a2/d1a289a955b1ea62506632da0228e3e6f8a819d588f72a13651a10e49cd6eac8.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/87/7c/877c0289d73e7c30ea02442ebbf95133d3bf62b037195ff9ea7ed8074b7f9012.jpg">800x600 pixels</a></li>
     </ul>
   </figure>
   <figure class="card-frame"><img alt="Lake of the Dead" src="https://i.ormos.uk/91/b7/91b7b1f7137e592824ddc39f70c297b1d5f9677a165fb29cb194f7764753e70d.jpg"></figure>

@@ -65,7 +65,7 @@ This week's desktop wallpaper is the *Urza's Legacy* flyer [Weatherseed Faeries]
 
 ![](https://i.ormos.uk/c4/c6/c4c619e9462b537302b4f315b63afdb1ccd5acaa4d33ae158422d0d685611082.jpg)
 
-[1024x768](https://web.archive.org/web/20030912000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_WeatherseedFaeries_1024x768.jpg)  
-[800x600](https://web.archive.org/web/20030912000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_WeatherseedFaeries_800x600.jpg)
+[1024x768](https://i.ormos.uk/a6/e0/a6e08a28afe32e85d13c708084cfcead3e9fc3c4ea770680b1aceed843483e13.jpg)\
+[800x600](https://i.ormos.uk/cd/ab/cdab2afde8c965c7ac66f12866d3bf7f3187b561e93a7cee1b23aeed825c9dca.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20030912000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

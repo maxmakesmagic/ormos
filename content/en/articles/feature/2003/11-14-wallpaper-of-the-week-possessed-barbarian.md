@@ -65,7 +65,7 @@ This week's desktop wallpaper is that haunted Barbarian Horror from *Torment*, *
 
 ![](https://i.ormos.uk/fb/09/fb098e8e5f7894f7dc74c75687176e880581feae2ddf35f1b7182d418b7edf7e.jpg)
 
-[1024x768 pixels](https://web.archive.org/web/20031114000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_PossessedBarbarian_1024x768.jpg)  
-[800x600 pixels](https://web.archive.org/web/20031114000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_PossessedBarbarian_800x600.jpg)
+[1024x768 pixels](https://i.ormos.uk/88/fb/88fb7ae64e4e1c7886462b204e6d58dcf56498416ec32980aad6580ce0dc8325.jpg)\
+[800x600 pixels](https://i.ormos.uk/99/bb/99bba4d619394614f58a12c5f601f6135874f0ff017003124b6f9676da7b5322.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20031114000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

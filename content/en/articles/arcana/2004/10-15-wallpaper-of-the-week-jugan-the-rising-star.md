@@ -83,11 +83,11 @@ This week's desktop wallpaper is Shishizaru's **Jugan, the Rising Star** from th
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://web.archive.org/web/20041015000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_JuganTheRisingStar_1280x960.jpg&amp;origin=mtgcom_arcana_671"><img alt="Jugan, the Rising Star (1280x960)" src="https://i.ormos.uk/e3/8e/e38e077b3631a7100c519c23c264c5198c239c24e04388ad714f4e7d8c5b21c0.jpg"></a>
+    <a href="https://i.ormos.uk/d8/c1/d8c1170864f4850ab8cbfb4d250e5944141bd940d74ff752759329ca140510aa.jpg"><img alt="Jugan, the Rising Star (1280x960)" src="https://i.ormos.uk/e3/8e/e38e077b3631a7100c519c23c264c5198c239c24e04388ad714f4e7d8c5b21c0.jpg"></a>
     <ul>
-      <li><a href="https://web.archive.org/web/20041015000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_JuganTheRisingStar_1280x960.jpg&amp;origin=mtgcom_arcana_671">1280x960 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20041015000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_JuganTheRisingStar_1024x768.jpg&amp;origin=mtgcom_arcana_671">1024x768 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20041015000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_JuganTheRisingStar_800x600.jpg&amp;origin=mtgcom_arcana_671">800x600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/d8/c1/d8c1170864f4850ab8cbfb4d250e5944141bd940d74ff752759329ca140510aa.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/20/f9/20f9d16c7d6c3a65de1f6287b491fe7f089cfea1ac7490582a1693df12a49794.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/f8/15/f8153449a2f05be52624b332953e15011562323a21f04116ee98c16a3b49df14.jpg">800x600 pixels</a></li>
     </ul>
   </figure>
   <figure class="card-frame"><img alt="Jugan, the Rising Star" src="https://i.ormos.uk/9f/33/9f33e0575a58319bd4ad0bd7e1b798f26fb7fa991287889e7803bb426c3c3b0f.jpg"></figure>

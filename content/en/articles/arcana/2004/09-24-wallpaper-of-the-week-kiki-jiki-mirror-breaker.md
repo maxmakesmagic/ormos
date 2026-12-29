@@ -83,11 +83,11 @@ This week's desktop wallpaper is Pete Venters's **Kiki-Jiki, Mirror Breaker** fr
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://web.archive.org/web/20040924000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_KikiJikiMirrorBreaker_1280x960.jpg&amp;origin=mtgcom_arcana_656"><img alt="Kiki-Jiki, Mirror Breaker (1280x960)" src="https://i.ormos.uk/12/10/1210131cc3166374624ff2a37598911122c321f0d18549fadb01e9112f7c8055.jpg"></a>
+    <a href="https://i.ormos.uk/df/bb/dfbb960ce3602bcbbd5e1029c02d05fecb2a0b5a03508f1ad2ae0b96c1ca3cd7.jpg"><img alt="Kiki-Jiki, Mirror Breaker (1280x960)" src="https://i.ormos.uk/12/10/1210131cc3166374624ff2a37598911122c321f0d18549fadb01e9112f7c8055.jpg"></a>
     <ul>
-      <li><a href="https://web.archive.org/web/20040924000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_KikiJikiMirrorBreaker_1280x960.jpg&amp;origin=mtgcom_arcana_656">1280x960 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20040924000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_KikiJikiMirrorBreaker_1024x768.jpg&amp;origin=mtgcom_arcana_656">1024x768 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20040924000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_KikiJikiMirrorBreaker_800x600.jpg&amp;origin=mtgcom_arcana_656">800x600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/df/bb/dfbb960ce3602bcbbd5e1029c02d05fecb2a0b5a03508f1ad2ae0b96c1ca3cd7.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/dd/a5/dda52e64627ad81eb3ee85a852c99e48c40b4fb486a2e57b921b65af4faa4bd7.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/e2/83/e283b32b41eb7eb95edbbcc86c6a644e18a38f7daf34f12e6bb1937a5fb4c7c2.jpg">800x600 pixels</a></li>
     </ul>
   </figure>
   <figure class="card-frame"><img alt="Kiki-Jiki, Mirror Breaker" src="https://i.ormos.uk/de/92/de92e9a71dc10ab3f574e1adfd0497060ff8ecec57469c5c87478fd8fb66b892.jpg"></figure>

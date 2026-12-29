@@ -83,11 +83,11 @@ This week's desktop wallpaper is Cliff Nielsen's **Urborg Panther** from *Mirage
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://web.archive.org/web/20040326000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_UrborgPanther_1280x960.jpg&amp;origin=mtgcom_arcana_532"><img alt="Urborg Panther (1280x960)" src="https://i.ormos.uk/4e/26/4e26b5482f3eff64bea0bf89793e725e5c8b8fd428adc521b1ed26d2b2e4a95a.jpg"></a>
+    <a href="https://i.ormos.uk/3e/da/3eda3b594163cb3ced831069c6e037b2ff3b7535131614ed2fc647f3340d3fdd.jpg"><img alt="Urborg Panther (1280x960)" src="https://i.ormos.uk/4e/26/4e26b5482f3eff64bea0bf89793e725e5c8b8fd428adc521b1ed26d2b2e4a95a.jpg"></a>
     <ul>
-      <li><a href="https://web.archive.org/web/20040326000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_UrborgPanther_1280x960.jpg&amp;origin=mtgcom_arcana_532">1280x960 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20040326000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_UrborgPanther_1024x768.jpg&amp;origin=mtgcom_arcana_532">1024x768 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20040326000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_UrborgPanther_800x600.jpg&amp;origin=mtgcom_arcana_532">800x600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/3e/da/3eda3b594163cb3ced831069c6e037b2ff3b7535131614ed2fc647f3340d3fdd.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/a4/5c/a45c48b4f06296380e9204d5948bbbd6418a92c5403cd85d9c25d4b171786322.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/d7/9b/d79b327c4f30637a7ecd2249439070f6f40b08de646ec1d0a0ddb143bef8f15e.jpg">800x600 pixels</a></li>
     </ul>
   </figure>
   <figure class="card-frame"><img alt="Urborg Panther" src="https://i.ormos.uk/9f/5e/9f5e62fa59ac6bc24cf22f76a2eaf597e8b34385482929acbd1bb4f792ea1213.jpg"></figure>

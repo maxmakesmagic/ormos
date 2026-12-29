@@ -95,11 +95,11 @@ This week's desktop wallpaper is Ron Spears's **Brothers Yamazaki** from the [*
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://web.archive.org/web/20041008000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_BrothersYamazaki_1280x960.jpg&amp;origin=mtgcom_arcana_666"><img alt="Kiki-Jiki, Mirror Breaker (1280x960)" src="https://i.ormos.uk/f0/2a/f02a6c0c211f98945a307ec41fc9b719d795d9608085fd814786867fd43df151.jpg"></a>
+    <a href="https://i.ormos.uk/96/cf/96cfffbdae7b2e04ab2fbc3357330a3ad42350e85aaff8938467baaf4e0fe518.jpg"><img alt="Kiki-Jiki, Mirror Breaker (1280x960)" src="https://i.ormos.uk/f0/2a/f02a6c0c211f98945a307ec41fc9b719d795d9608085fd814786867fd43df151.jpg"></a>
     <ul>
-      <li><a href="https://web.archive.org/web/20041008000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_BrothersYamazaki_1280x960.jpg&amp;origin=mtgcom_arcana_666">1280x960 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20041008000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_BrothersYamazaki_1024x768.jpg&amp;origin=mtgcom_arcana_666">1024x768 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20041008000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_BrothersYamazaki_800x600.jpg&amp;origin=mtgcom_arcana_666">800x600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/96/cf/96cfffbdae7b2e04ab2fbc3357330a3ad42350e85aaff8938467baaf4e0fe518.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/fc/52/fc52c3f34197bc28174458c631509be80c229b2e1dd7004a23502ef66057ea7f.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/82/7c/827c8cd6d72ae1611c82554898d6707ddadf33d92754ae3775620eb3cd956a5d.jpg">800x600 pixels</a></li>
     </ul>
   </figure>
   <figure class="card-frame"><img alt="Brothers Yamazaki" src="https://i.ormos.uk/d5/bb/d5bbc1fabbc1690ae9b4ee70ccb5372de864531796efc428014558b71d64d905.jpg"></figure>

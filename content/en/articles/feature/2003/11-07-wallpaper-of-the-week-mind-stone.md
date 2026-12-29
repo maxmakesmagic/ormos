@@ -65,7 +65,7 @@ This week's desktop wallpaper is Adam Rex's amazing **[Mind Stone](https://web.a
 
 ![](https://i.ormos.uk/d3/86/d386a3a579c1a2355d35f3772d359f447d7026fcc732b3cf92f435296e3f4173.jpg)
 
-[1024x768 pixels](https://web.archive.org/web/20031107000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_MindStone_1024x768.jpg)  
-[800x600 pixels](https://web.archive.org/web/20031107000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_MindStone_800x600.jpg)
+[1024x768 pixels](https://i.ormos.uk/70/67/7067e8669847af930f1a1e49224dffe12f2780f71a77f0ac1eef7b1f338ece0f.jpg)\
+[800x600 pixels](https://i.ormos.uk/be/ac/beacab0f028d6ec2c089bb80a86dd4adbc37c79ee097c40e015fab28b19dd453.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20031107000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

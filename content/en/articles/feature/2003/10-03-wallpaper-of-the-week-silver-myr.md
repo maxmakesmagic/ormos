@@ -65,7 +65,7 @@ This week's desktop wallpaper is *Mirrodin's* "blue [Manakin](https://web.archiv
 
 ![](https://i.ormos.uk/ff/a7/ffa76a6269356a6ea0353d2ecdf134e3490cb250c62520733802fe1e7dfbce8c.jpg)
 
-[1024x768 pixels](https://web.archive.org/web/20031003000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_SilverMyr_1024x768.jpg)  
-[800x600 pixels](https://web.archive.org/web/20031003000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_SilverMyr_800x600.jpg)
+[1024x768 pixels](https://i.ormos.uk/6e/e4/6ee4710b5d76348e1a2fee08128d47b50fe6140b7646df73f576c0ee025ca249.jpg)\
+[800x600 pixels](https://i.ormos.uk/ca/1f/ca1f75601a5a782825a5e3dbdd770c00aa15f4835e2d000f9cd0087db72806a5.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20031003000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

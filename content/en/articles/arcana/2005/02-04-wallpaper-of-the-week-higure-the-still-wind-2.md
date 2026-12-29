@@ -83,11 +83,11 @@ This week's desktop wallpaper is Christopher Moeller's **Higure, the Still Wind*
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://web.archive.org/web/20050204000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_HiguretheStillWind_1280x960.jpg&amp;origin=mtgcom_arcana_750"><img alt="Iwamori of the Open Fist (1280x960)" src="https://i.ormos.uk/c7/5a/c75a810bb7018db2b78e92496e0aae00e4ca681b445f79aac616f0ff26c7c546.jpg"></a>
+    <a href="https://i.ormos.uk/0c/cf/0ccf3894289247a7fbd33683ee59830bb9e471409ed8c4eeceaf907c08abdb67.jpg"><img alt="Iwamori of the Open Fist (1280x960)" src="https://i.ormos.uk/c7/5a/c75a810bb7018db2b78e92496e0aae00e4ca681b445f79aac616f0ff26c7c546.jpg"></a>
     <ul>
-      <li><a href="https://web.archive.org/web/20050204000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_HiguretheStillWind_1280x960.jpg&amp;origin=mtgcom_arcana_750">1280x960 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20050204000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_HiguretheStillWind_1024x768.jpg&amp;origin=mtgcom_arcana_750">1024x768 pixels</a></li>
-      <li><a href="https://web.archive.org/web/20050204000000/http://www.wizards.com/leaving.asp?url=/magic/images/mtgcom/wallpapers/Wallpaper_HiguretheStillWind_800x600.jpg&amp;origin=mtgcom_arcana_750">800x600 pixels</a></li>
+      <li><a href="https://i.ormos.uk/0c/cf/0ccf3894289247a7fbd33683ee59830bb9e471409ed8c4eeceaf907c08abdb67.jpg">1280x960 pixels</a></li>
+      <li><a href="https://i.ormos.uk/45/52/45529912d5ec94d33cc97e42124df1f1366c075bb498222f2632fac796ffb780.jpg">1024x768 pixels</a></li>
+      <li><a href="https://i.ormos.uk/f0/80/f0809d1dc2b05fc81741f0ca7a1c3eb926d05262bd3c6c41563611644a1f86bd.jpg">800x600 pixels</a></li>
     </ul>
   </figure>
   <figure class="card-frame"><img alt="Higure, the Still Wind" src="https://i.ormos.uk/c0/2c/c02c6a4dabd3caa6ed7437de8c5d0fa565019e673e173b6d4d0f409b3b996172.jpg"></figure>
