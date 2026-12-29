@@ -61,7 +61,8 @@ jobs:
           ORMOS_R2_LIST_TOKEN: ${{ secrets.R2_LIST_API_TOKEN }}
         run: >-
           uv run --locked --no-sync ormos-deploy
-          --site "$RUNNER_TEMP/site" --output "$RUNNER_TEMP/upload-plan" --apply
+          --site "$RUNNER_TEMP/site" --inventory "$RUNNER_TEMP/inventory.ndjson"
+          --output "$RUNNER_TEMP/upload-plan" --apply
       - name: Summarize R2 upload plan
         if: ${{ steps.deploy.outcome == 'success' }}
         run: >-

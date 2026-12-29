@@ -6,10 +6,14 @@ from collections.abc import Mapping
 from gzip import decompress
 from pathlib import Path
 
-from .paths import component, write_new
+from .paths import FileDigest, component, write_new
 
 
-def write_search_order(output: Path, dates: Mapping[str, str]) -> None:
+def write_search_order(
+    output: Path,
+    dates: Mapping[str, str],
+    digests: dict[str, FileDigest] | None = None,
+) -> None:
     """Write one sort lookup file per language without changing Pagefind shards."""
     pagefind = output / "pagefind"
     shards: dict[str, set[str]] = defaultdict(set)
@@ -26,7 +30,12 @@ def write_search_order(output: Path, dates: Mapping[str, str]) -> None:
         for path in sorted(paths):
             directory = output / path.lstrip("/") / "fragment"
             for file in directory.glob(f"{component(language)}_*.pf_fragment"):
-                payload = decompress(file.read_bytes()).removeprefix(b"pagefind_dcd")
+                data = file.read_bytes()
+                if digests is not None:
+                    key = file.relative_to(output).as_posix()
+                    if key not in digests:
+                        digests[key] = FileDigest.of(data)
+                payload = decompress(data).removeprefix(b"pagefind_dcd")
                 fragment = json.loads(payload)
                 url = fragment["url"]
                 canonical = url.removesuffix("/index.html").rstrip("/")

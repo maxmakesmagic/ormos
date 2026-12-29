@@ -15,6 +15,7 @@ from ormos.content import Document
 from ormos.html_cache import HtmlCache
 from ormos.media_links import MediaLinks
 from ormos.paths import site_file, write_html, write_new
+from ormos.upload_plan import SiteObject, UploadPlan
 
 
 def _files(directory: Path) -> dict[Path, bytes]:
@@ -25,7 +26,9 @@ def _files(directory: Path) -> dict[Path, bytes]:
     }
 
 
-def test_partial_build(tmp_path: Path, caplog: pytest.LogCaptureFixture) -> None:
+def test_partial_build(
+    tmp_path: Path, caplog: pytest.LogCaptureFixture, monkeypatch: pytest.MonkeyPatch
+) -> None:
     """Refresh history links, indexes and navigation around cached articles."""
     source = tmp_path / "source"
     data = source / "data"
@@ -56,15 +59,40 @@ def test_partial_build(tmp_path: Path, caplog: pytest.LogCaptureFixture) -> None
     first.write_text(first.read_text().replace("title: first", "title: Revised"))
     article("another", 4)
 
-    updated = replace(build, output=tmp_path / "updated")
-    updated.build()
-    assert "Restored 1 of 3 HTML documents" in caplog.text
-    repeat = replace(build, output=tmp_path / "repeat")
-    repeat.build()
+    updated = replace(
+        build,
+        output=tmp_path / "updated",
+        inventory=tmp_path / "updated.ndjson",
+        pagefind_cache=tmp_path / "shards",
+    )
+    repeat = replace(
+        updated, output=tmp_path / "repeat", inventory=tmp_path / "repeat.ndjson"
+    )
+    read = SiteObject.from_file
+
+    def fallback(root: Path, key: str, redirect: str | None) -> SiteObject:
+        assert not key.endswith((".html", ".pf_fragment"))
+        assert not key.startswith(("pagefind/part-", "assets/mana/"))
+        assert key != "assets/archive.css"
+        return read(root, key, redirect)
+
+    with monkeypatch.context() as patch:
+        patch.setattr(SiteObject, "from_file", staticmethod(fallback))
+        caplog.set_level(logging.INFO, logger="ormos.search")
+        updated.build()
+        assert "Restored 1 of 3 HTML documents" in caplog.text
+        repeat.build()
+    assert "Reused Pagefind shard" in caplog.text
     assert "Restored 3 of 3 HTML documents" in caplog.text
     clean = replace(build, output=tmp_path / "clean", html_cache=None)
     clean.build()
     assert _files(clean.output) == _files(updated.output) == _files(repeat.output)
+    plan = tmp_path / "plan"
+    UploadPlan(clean.output, updated.inventory, (), plan).write()
+    assert (plan / "inventory.ndjson").read_bytes() == updated.inventory.read_bytes()
+    assert updated.inventory.read_bytes() == repeat.inventory.read_bytes()
+    assert not (plan / "upload.ndjson").stat().st_size
+    assert not (plan / "removed.ndjson").stat().st_size
 
 
 def test_git_edits_and_damaged_records(tmp_path: Path) -> None:

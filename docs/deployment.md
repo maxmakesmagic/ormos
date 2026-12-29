@@ -13,13 +13,37 @@ If the deployment received later updates, pass each verified inventory with `--o
 The plan writes new and changed files to `upload.ndjson`. It lists keys absent from the build in `removed.ndjson`.
 If the deployment matches `inventory.ndjson`, use that file as the next baseline.
 
+## Reuse the build inventory
+
+The builder can save a local inventory alongside the site. It records the size and SHA-256 of the final HTML, copied assets and search files. It reads any remaining files from disk. Keep the inventory outside the site so it never becomes a public file.
+
+```sh
+uv run --locked ormos-build --output ../ormos-site --inventory ../inventory.ndjson
+```
+
+With the deployment dependencies and read credentials for the state bucket, you can preview the changes.
+
+```sh
+uv run --locked --group deploy ormos-deploy --inventory ../inventory.ndjson --output ../ormos-upload-plan
+```
+
+The preview reads `deployment.zip` once and makes no requests to the site bucket. To compare the inventory with a full scan locally, run these commands.
+
+```sh
+uv run --locked ormos-inventory --site ../ormos-site --output ../scanned.ndjson
+cmp ../inventory.ndjson ../scanned.ndjson
+```
+
 ## GitHub deployment
 
 Pushes to `main` build the site in the `production` environment. If `main` moves during the build, the workflow skips deployment and lists both commits in the job summary.
 
-The deploy uploads new and changed files first. It then deletes files in the deployment inventory that the new build omits.
+The production job passes both `--site` and `--inventory` from the same build to `ormos-deploy --apply`. It checks the local filenames, sizes, modification times, redirects and serving metadata before it writes to R2. If you edit the site after the build, omit `--inventory` to force a full scan.
+
+The deploy verifies the bytes of each new or changed file before upload. It then deletes files in the deployment inventory that the new build omits. If the inventories match and no deployment is pending, the job makes no writes.
 
 Pull requests run lint and tests. Changes to archive content, data, source code, build scripts, or dependencies also trigger a site build. The site build can also calculate a dry upload plan for pull requests from branches in this repository.
+When a pull request changes the inventory code, CI compares the generated inventory with a full local scan. Both files must match byte for byte.
 
 ## Set up Cloudflare R2 and GitHub Actions
 

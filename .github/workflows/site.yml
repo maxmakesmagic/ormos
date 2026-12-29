@@ -45,6 +45,11 @@ jobs:
       - name: Build archive site
         if: ${{ env.BUILD_ARCHIVE == 'true' }}
         uses: ./.github/actions/build-site
+      - name: Compare the build inventory with a full scan
+        if: ${{ env.BUILD_ARCHIVE == 'true' && needs.checks.outputs.inventory_changed == 'true' }}
+        run: |
+          uv run --locked --no-sync ormos-inventory --site "$RUNNER_TEMP/site" --output "$RUNNER_TEMP/scanned.ndjson"
+          cmp "$RUNNER_TEMP/inventory.ndjson" "$RUNNER_TEMP/scanned.ndjson"
       - name: Calculate upload plan
         id: plan
         if: >-
@@ -58,7 +63,7 @@ jobs:
           AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_STATE_READ_SECRET_ACCESS_KEY }}
         run: >-
           uv run --locked --no-sync ormos-deploy
-          --site "$RUNNER_TEMP/site" --output "$RUNNER_TEMP/upload-plan"
+          --inventory "$RUNNER_TEMP/inventory.ndjson" --output "$RUNNER_TEMP/upload-plan"
       - name: Summarize R2 upload plan
         if: ${{ steps.plan.outcome == 'success' }}
         run: >-

@@ -36,7 +36,7 @@ from .html import (
 from .html_cache import HtmlCache
 from .media_links import MEDIA_NOT_FOUND_ROUTE, MEDIA_NOT_FOUND_SCRIPT, MediaLinks
 from .media_search import MediaSearchIndex
-from .paths import read_json_lines
+from .paths import FileDigest, read_json_lines
 from .podcasts import PodcastLibrary
 from .profiles import read_author_profiles
 from .sealed_decks import SealedDecks
@@ -46,6 +46,7 @@ from .sets import SET_MINISITES, SetCollection
 from .site import Site
 from .sitemap import Sitemap
 from .story import story_urls
+from .upload_plan import BuildInventory
 from .url_lookup import URL_LOOKUP_ROUTE, URL_LOOKUP_SCRIPT, write_url_lookup
 from .videos import VIDEO_SCRIPT, VideoLibrary
 
@@ -105,7 +106,7 @@ def _init_render_worker(
     _worker_sealed_pools = sealed_pools
 
 
-def _render_archive_document(job: tuple[Path, Path]) -> tuple[Document, str]:
+def _render_archive_document(job: tuple[Path, Path]) -> tuple[Document, FileDigest]:
     return render_document(
         job,
         flash=_worker_flash,
@@ -134,6 +135,7 @@ class ArchiveBuilder:
     pagefind_cache: Path | None = None
     require_direct_downloads: bool = False
     html_cache: Path | None = None
+    inventory: Path | None = None
 
     def build(self) -> BuildResult:
         """Render the archive and publish the output after indexing succeeds."""
@@ -163,6 +165,14 @@ class ArchiveBuilder:
             raise FileExistsError(f"Destination already exists: {self.output}")
         if cache is not None and (cache == output or output in cache.parents):
             raise ValueError("The Pagefind cache must be outside the site destination")
+        if self.inventory is not None:
+            inventory = self.inventory.resolve()
+            if inventory == output or output in inventory.parents:
+                raise ValueError("The inventory must be outside the site destination")
+            if inventory.exists() or self.inventory.is_symlink():
+                raise FileExistsError(
+                    f"Inventory file already exists: {self.inventory}"
+                )
 
         if self.html_cache is not None:
             directory = self.html_cache.resolve()
@@ -207,7 +217,10 @@ class ArchiveBuilder:
                 read_author_profiles(data),
                 flash=flash.references() if flash.items else None,
             )
-            self._copy_assets(site.output, library, flash, podcasts)
+            records = (
+                BuildInventory(site.output) if self.inventory is not None else None
+            )
+            self._copy_assets(site.output, library, flash, podcasts, records)
             self._render_documents(
                 site,
                 files,
@@ -219,7 +232,11 @@ class ArchiveBuilder:
             write_histories(site.output, site.entries.values(), site.html_digests)
             sealed_paths = sealed_decks.write(site)
             if sealed_paths:
-                copytree(ASSETS / "sealed-deck", site.output / "assets/sealed-deck")
+                copytree(
+                    ASSETS / "sealed-deck",
+                    site.output / "assets/sealed-deck",
+                    copy_function=records.copy if records else copyfile,
+                )
             minisites = site.standalone_pages(source / "sites", media_links, card_links)
             minisites.extend(
                 (entry.path, entry.title)
@@ -272,9 +289,13 @@ class ArchiveBuilder:
             )
             plan = data / "search-plan.json"
             searchable = site.search_documents()
-            SearchIndex(site.output, cache, html_digests=site.html_digests).build(
-                searchable, plan if plan.is_file() else None
-            )
+            digests = records.digests if records else None
+            SearchIndex(
+                site.output,
+                cache,
+                html_digests=site.html_digests,
+                output_digests=digests,
+            ).build(searchable, plan if plan.is_file() else None)
             if media_records:
                 media_search.build(media_records)
             dates = {
@@ -289,7 +310,16 @@ class ArchiveBuilder:
                 for record in media_records
                 if record.published
             )
-            write_search_order(site.output, dates)
+            write_search_order(site.output, dates, digests)
+            if records is not None and self.inventory is not None:
+                records.write(
+                    self.inventory,
+                    site.html_digests,
+                    {
+                        path: redirect.target
+                        for path, redirect in site.redirects.items()
+                    },
+                )
             if output.exists() or output.is_symlink():
                 raise FileExistsError(f"Destination already exists: {output}")
             site.output.rename(output)
@@ -304,7 +334,7 @@ class ArchiveBuilder:
         card_links: CardLinks,
         sealed_pools: dict[str, dict],
     ) -> None:
-        results: dict[Path, tuple[Document, str]] = {}
+        results: dict[Path, tuple[Document, FileDigest]] = {}
         cache = None
         if self.html_cache is not None:
             start = perf_counter()
@@ -364,6 +394,7 @@ class ArchiveBuilder:
         library: VideoLibrary,
         flash: FlashLibrary,
         podcasts: PodcastLibrary,
+        records: BuildInventory | None,
     ) -> None:
         destination = output / "assets"
         destination.mkdir()
@@ -372,14 +403,15 @@ class ArchiveBuilder:
             if library.videos or podcasts.episodes
             else SITE_ASSETS
         )
+        copy = records.copy if records else copyfile
         for name in names:
-            copyfile(ASSETS / name, destination / name)
-        copytree(ASSETS / "mana", destination / "mana")
-        copytree(ASSETS / "spectral", destination / "spectral")
+            copy(ASSETS / name, destination / name)
+        for folder in ("mana", "spectral"):
+            copytree(ASSETS / folder, destination / folder, copy_function=copy)
         if flash.items:
-            copyfile(ASSETS / FLASH_SCRIPT, destination / FLASH_SCRIPT)
+            copy(ASSETS / FLASH_SCRIPT, destination / FLASH_SCRIPT)
             flash.write_assets(
-                destination, Path.cwd() / "node_modules/@ruffle-rs/ruffle"
+                destination, Path.cwd() / "node_modules/@ruffle-rs/ruffle", copy=copy
             )
 
     @staticmethod
@@ -439,6 +471,9 @@ def main() -> None:
     )
     parser.add_argument("--output", type=Path, required=True, help="New site directory")
     parser.add_argument(
+        "--inventory", type=Path, help="Write a deployment inventory outside the site"
+    )
+    parser.add_argument(
         "--require-direct-downloads",
         action="store_true",
         help="Fail if a Wizards or Wayback download still needs an Ormos file URL",
@@ -469,6 +504,7 @@ def main() -> None:
         args.pagefind_cache,
         require_direct_downloads=args.require_direct_downloads,
         html_cache=args.html_cache,
+        inventory=args.inventory,
     )
     try:
         result = builder.build()

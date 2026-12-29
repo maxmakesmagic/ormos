@@ -6,15 +6,16 @@ import logging
 import os
 import re
 from collections import Counter
-from collections.abc import Iterable, Iterator
-from dataclasses import dataclass
+from collections.abc import Iterable, Iterator, Mapping
+from dataclasses import dataclass, field
 from hashlib import sha256
 from mimetypes import MimeTypes
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from time import perf_counter
 from typing import TextIO
 
-from .paths import read_json_lines, route, site_file
+from .paths import FileDigest, read_json_lines, route, site_key
 
 CONTENT_TYPES = {
     ".css": "text/css",
@@ -96,18 +97,26 @@ class SiteObject:
             while block := stream.read(1024 * 1024):
                 digest.update(block)
             size = stream.tell()
+        return cls.from_digest(key, FileDigest(size, digest.hexdigest()), redirect)
+
+    @classmethod
+    def from_digest(
+        cls, key: str, digest: FileDigest, redirect: str | None
+    ) -> "SiteObject":
+        """Use the same serving metadata for scanned and generated files."""
+        _object_key(key)
         if key == "robots.txt":
             content_type = "text/plain; charset=utf-8"
         else:
             content_type = (
-                CONTENT_TYPES.get(path.suffix.lower())
-                or MIME_TYPES.guess_type(path.name)[0]
+                CONTENT_TYPES.get(os.path.splitext(key)[1].lower())
+                or MIME_TYPES.guess_type(os.path.basename(key))[0]
                 or "application/octet-stream"
             )
         return cls(
             key,
-            size,
-            digest.hexdigest(),
+            digest.size,
+            digest.sha256,
             content_type,
             _cache_control(content_type),
             redirect,
@@ -195,10 +204,14 @@ class _SiteInventory:
             raise ValueError(f"No files in site directory: {root}")
         return sorted(keys)
 
-    def _redirects(self) -> dict[str, str]:
+    def _redirects(self, files: Mapping[str, int] | None = None) -> dict[str, str]:
         root = self.root
         path = root / "redirects.jsonl"
         redirects: dict[str, str] = {}
+
+        def present(key: str) -> bool:
+            return key in files if files is not None else (root / key).is_file()
+
         if path.is_file():
             for row in read_json_lines(path):
                 source, target = row.get("path"), row.get("target")
@@ -206,14 +219,35 @@ class _SiteInventory:
                     raise ValueError(  # noqa: TRY004
                         f"Invalid redirect entry in {path}: {row}"
                     )
-                key = site_file(root, source).relative_to(root).as_posix()
+                key = site_key(source)
                 target = route(target)
-                if key in redirects or not (root / key).is_file():
+                if key in redirects or not present(key):
                     raise ValueError(f"Missing or duplicate redirect object: {key}")
-                if not site_file(root, target).is_file():
+                if not present(site_key(target)):
                     raise ValueError(f"Missing redirect destination: {target}")
                 redirects[key] = target
         return redirects
+
+    def checked_candidate(self, path: Path) -> Iterator[SiteObject]:
+        """Reject incomplete or stale plans before they can cause any R2 writes."""
+        sizes = {}
+        created = path.stat().st_mtime_ns
+        for key, entry in _site_files(self.root):
+            info = entry.stat(follow_symlinks=False)
+            if info.st_mtime_ns > created:
+                raise ValueError(f"Built file changed after inventory: {key}")
+            sizes[key] = info.st_size
+        redirects = self._redirects(sizes)
+        for record in _candidate_objects(path):
+            key = record.key
+            size = sizes.pop(key, None)
+            if size is None or record != SiteObject.from_digest(
+                key, FileDigest(size, record.sha256), redirects.get(key)
+            ):
+                raise ValueError(f"Inventory does not match the built site: {key}")
+            yield record
+        if sizes:
+            raise ValueError(f"Built file missing from inventory: {next(iter(sizes))}")
 
     def _objects(self) -> Iterator[SiteObject]:
         keys = self._keys()
@@ -223,15 +257,87 @@ class _SiteInventory:
             yield SiteObject.from_file(self.root, key, redirects.get(key))
 
     def _write(self, output: Path) -> None:
-        if output.exists() or output.is_symlink():
-            raise FileExistsError(f"Inventory file already exists: {output}")
-        output.parent.mkdir(parents=True, exist_ok=True)
-        with TemporaryDirectory(prefix=f".{output.name}-", dir=output.parent) as stage:
-            candidate = Path(stage) / "inventory.ndjson"
-            with candidate.open("w", encoding="utf-8") as stream:
-                for record in self._objects():
-                    record.write(stream)
-            output.hardlink_to(candidate)
+        _write_candidate(output, self._objects())
+
+
+def _write_candidate(output: Path, records: Iterable[SiteObject]) -> None:
+    if output.exists() or output.is_symlink():
+        raise FileExistsError(f"Inventory file already exists: {output}")
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(prefix=f".{output.name}-", dir=output.parent) as stage:
+        candidate = Path(stage) / "inventory.ndjson"
+        with candidate.open("w", encoding="utf-8") as stream:
+            for record in records:
+                record.write(stream)
+        output.hardlink_to(candidate)
+
+
+def _site_files(root: Path) -> Iterator[tuple[str, os.DirEntry[str]]]:
+    """Walk the output without following links or calling stat on every path."""
+    pending = [(str(root), "")]
+    while pending:
+        directory, prefix = pending.pop()
+        with os.scandir(directory) as entries:
+            for entry in entries:
+                key = prefix + entry.name
+                if entry.is_file(follow_symlinks=False):
+                    yield key, entry
+                elif entry.is_dir(follow_symlinks=False):
+                    pending.append((entry.path, key + "/"))
+                else:
+                    raise ValueError(f"Expected a regular site file: {entry.path}")
+
+
+@dataclass
+class BuildInventory:
+    """Collect checksums as the builder writes files into a fresh directory."""
+
+    root: Path
+    digests: dict[str, FileDigest] = field(default_factory=dict)
+
+    def copy(self, source: str | Path, destination: str | Path) -> str:
+        """Copy a static asset and record the bytes that went to disk."""
+        path = Path(destination)
+        with Path(source).open("rb") as src, path.open("xb") as dst:
+            self.digests[path.relative_to(self.root).as_posix()] = FileDigest.copy(
+                src, dst
+            )
+        return str(path)
+
+    def write(
+        self,
+        output: Path,
+        html: Mapping[str, FileDigest],
+        redirects: Mapping[str, str],
+    ) -> None:
+        """Include final HTML and hash any outputs from uninstrumented writers."""
+        start = perf_counter()
+        self.digests.update((site_key(path), digest) for path, digest in html.items())
+        targets = {site_key(path): target for path, target in redirects.items()}
+        keys = {key for key, _ in _site_files(self.root)}
+        if not keys:
+            raise ValueError("The built site is empty")
+        for source, target in targets.items():
+            if source not in keys or site_key(target) not in keys:
+                raise ValueError(f"Missing redirect source or target: {source}")
+        if not self.digests.keys() <= keys:
+            raise ValueError("A recorded output is missing from the built site")
+
+        def records() -> Iterator[SiteObject]:
+            for key in sorted(keys):
+                if digest := self.digests.get(key):
+                    yield SiteObject.from_digest(key, digest, targets.get(key))
+                else:
+                    yield SiteObject.from_file(self.root, key, targets.get(key))
+
+        _write_candidate(output, records())
+        logger.info(
+            "Wrote inventory for %s files in %.1fs (reused %s checksums, read %s files)",
+            f"{len(keys):,}",
+            perf_counter() - start,
+            f"{len(self.digests):,}",
+            f"{len(keys) - len(self.digests):,}",
+        )
 
 
 def _write_plan(
@@ -293,19 +399,25 @@ class UploadPlan:
 
 @dataclass(frozen=True, slots=True)
 class InventoryPlan:
-    """Compare inventory records without opening or executing candidate files."""
+    """Compare a local inventory with the last verified deployment."""
 
     candidate: Path
     baseline: Path
     output: Path
+    site: Path | None = None
 
     def write(self) -> None:
         """Write a comparison against the verified deployment inventory."""
-        _write_plan(
-            self.output,
-            _read_baseline(self.baseline),
-            _candidate_objects(self.candidate),
+        records = (
+            _candidate_objects(self.candidate)
+            if self.site is None
+            else _SiteInventory(_site_root(self.site, self.output)).checked_candidate(
+                self.candidate
+            )
         )
+        start = perf_counter()
+        _write_plan(self.output, _read_baseline(self.baseline), records)
+        logger.info("Compared deployment inventories in %.1fs", perf_counter() - start)
 
 
 def _configure_logging() -> None:

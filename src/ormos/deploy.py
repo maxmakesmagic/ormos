@@ -549,12 +549,17 @@ class R2Deployment:
         self._put_state(etag, plan / INVENTORY)
         logger.info("Published the verified deployment inventory")
 
-    def run(self, site: Path, output: Path, *, apply: bool) -> None:
+    def run(
+        self, site: Path, output: Path, *, apply: bool, inventory: Path | None = None
+    ) -> None:
         """Create an upload plan and apply it only when requested."""
         with TemporaryDirectory(prefix="ormos-deployment-") as temp:
             state = self._get_state(Path(temp))
             baseline = self._reconcile(state) if apply else state.dry_baseline()
-            UploadPlan(site, baseline, (), output).write()
+            if inventory is None:
+                UploadPlan(site, baseline, (), output).write()
+            else:
+                InventoryPlan(inventory, baseline, output, site).write()
             if apply:
                 self._apply(state, baseline, site.resolve(strict=True), output)
 
@@ -612,10 +617,9 @@ def _deployment(*, workers: int = DEFAULT_WORKERS) -> R2Deployment:
 def main() -> int:
     """Read the command arguments and plan or apply an archive deployment."""
     parser = argparse.ArgumentParser(description="Deploy a built Ormos site to R2.")
-    source = parser.add_mutually_exclusive_group(required=True)
-    source.add_argument("--site", type=Path, help="Built site directory")
-    source.add_argument(
-        "--inventory", type=Path, help="Candidate inventory for a dry plan"
+    parser.add_argument("--site", type=Path, help="Built site directory")
+    parser.add_argument(
+        "--inventory", type=Path, help="Local inventory from the same build"
     )
     parser.add_argument("--output", type=Path, required=True, help="New plan directory")
     parser.add_argument(
@@ -630,8 +634,10 @@ def main() -> int:
         help="Apply and verify planned uploads and removals",
     )
     args = parser.parse_args()
-    if args.apply and args.inventory is not None:
+    if args.apply and args.site is None:
         parser.error("--apply requires a built site directory")
+    if args.site is None and args.inventory is None:
+        parser.error("Provide --site or --inventory")
     if args.workers < 1:
         parser.error("--workers must be at least 1")
     logging.basicConfig(
@@ -641,10 +647,12 @@ def main() -> int:
     )
     try:
         deployment = _deployment(workers=args.workers)
-        if args.inventory is not None:
+        if args.site is None:
             deployment.plan_inventory(args.inventory, args.output)
         else:
-            deployment.run(args.site, args.output, apply=args.apply)
+            deployment.run(
+                args.site, args.output, apply=args.apply, inventory=args.inventory
+            )
     except ClientError as error:
         # _put_file logs each failed PUT alongside its own request details.
         if error.operation_name != "PutObject":
