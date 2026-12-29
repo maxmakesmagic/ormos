@@ -9,7 +9,8 @@ def main() -> int:
         [
             "git",
             "diff",
-            "--quiet",
+            "--name-only",
+            "-z",
             "--no-renames",
             "HEAD^1",
             "HEAD",
@@ -30,11 +31,21 @@ def main() -> int:
             ":(glob)**/*.py",
             ":(exclude,glob).github/scripts/**/*.py",
         ],
-        check=False,
+        check=True,
+        stdout=subprocess.PIPE,
     )
-    if result.returncode not in (0, 1):
-        return result.returncode
-    print(f"build_changed={'true' if result.returncode == 1 else 'false'}")
+    inventory_inputs = {
+        b"src/ormos/build.py",
+        b"src/ormos/deploy.py",
+        b"src/ormos/paths.py",
+        b"src/ormos/search.py",
+        b"src/ormos/search_order.py",
+        b"src/ormos/upload_plan.py",
+        b".github/actions/build-site/pages/build.mjs",
+    }
+    print(f"build_changed={str(bool(result.stdout)).lower()}")
+    changed = any(path in inventory_inputs for path in result.stdout.split(b"\0"))
+    print(f"inventory_changed={str(changed).lower()}")
     return 0
 
 

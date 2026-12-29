@@ -25,7 +25,7 @@ from .html import (
     render_template,
 )
 from .media_links import MediaLinks
-from .paths import component, route, site_file, write_html
+from .paths import FileDigest, component, route, site_file, write_html
 from .sealed_decks import mark_unknown_decks
 
 if TYPE_CHECKING:
@@ -701,7 +701,7 @@ def render_document(
     media_links: MediaLinks | None = None,
     card_links: CardLinks | None = None,
     sealed_pools: dict[str, dict] | None = None,
-) -> tuple[Document, str]:
+) -> tuple[Document, FileDigest]:
     """Write the rendered page and return its metadata and HTML digest."""
     source, output = job
     article = ArticleSource.read(source)

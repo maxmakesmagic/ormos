@@ -11,7 +11,8 @@ const html = join(root, "html-cache");
 const publish = process.env.GITHUB_EVENT_NAME === "push" && process.env.GITHUB_REF === "refs/heads/main";
 execFileSync("uv", [
   "run", "--locked", "--no-sync", "ormos-build", "--require-direct-downloads",
-  "--output", join(root, "site"), "--pagefind-cache", cache,
+  "--output", join(root, "site"), "--inventory", join(root, "inventory.ndjson"),
+  "--pagefind-cache", cache,
   // A pull request with an empty cache has nowhere to save a first render.
   ...(publish || existsSync(html) ? ["--html-cache", html] : []),
 ], {

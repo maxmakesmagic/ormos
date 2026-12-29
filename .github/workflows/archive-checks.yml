@@ -6,6 +6,9 @@ on:
       build_changed:
         description: Whether the pull request changes archive build inputs.
         value: ${{ jobs.lint.outputs.build_changed }}
+      inventory_changed:
+        description: Whether the pull request changes how the deployment inventory is built or used.
+        value: ${{ jobs.lint.outputs.inventory_changed }}
     secrets:
       R2_LIST_API_TOKEN:
         required: false
@@ -19,6 +22,7 @@ jobs:
     runs-on: ubuntu-26.04
     outputs:
       build_changed: ${{ steps.changes.outputs.build_changed }}
+      inventory_changed: ${{ steps.changes.outputs.inventory_changed }}
     steps:
       - name: Check out Python sources
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1

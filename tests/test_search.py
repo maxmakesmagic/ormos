@@ -296,6 +296,22 @@ def test_search_reuses_only_unchanged_full_text_shards(
     assert _bundle_files(recovered) == _bundle_files(fresh)
 
 
+def test_incomplete_shard_does_not_publish_checksums(tmp_path: Path) -> None:
+    """Discard partially extracted files and hashes when a cache entry is invalid."""
+    cache = tmp_path / "cache.zip"
+    with ZipFile(cache, "w") as archive:
+        archive.comment = b"matching key"
+        archive.writestr("index/part.pf_index", "partial")
+        archive.writestr("../unexpected", "invalid")
+    index = tmp_path / "pagefind/part-001"
+    digests = {}
+    search = SearchIndex(tmp_path, output_digests=digests)
+    assert search._restore_shard(cache, b"matching key", index, 1) is None
+    assert not index.exists()
+    assert not (index.parent / "unexpected").exists()
+    assert not digests
+
+
 def test_search_indexes_have_document_filters(tmp_path: Path) -> None:
     """Index filters for articles and events, and keep title search article-only."""
     article = Document.read(

@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import re
 from collections import defaultdict
+from collections.abc import Callable
 from dataclasses import dataclass
 from pathlib import Path
 from shutil import copyfile
@@ -253,14 +254,16 @@ class FlashLibrary:
         )
 
     @staticmethod
-    def write_assets(assets: Path, runtime: Path) -> None:
+    def write_assets(
+        assets: Path, runtime: Path, *, copy: Callable[[Path, Path], object] = copyfile
+    ) -> None:
         """Copy the pinned Ruffle runtime."""
         if not all((runtime / name).is_file() for name in RUFFLE_RUNTIME_FILES):
             raise ValueError("Run npm ci to install the local Ruffle runtime")
         destination = assets / "ruffle"
         destination.mkdir()
         for name in RUFFLE_RUNTIME_FILES:
-            copyfile(runtime / name, destination / name)
+            copy(runtime / name, destination / name)
 
     def write_pages(self, site: Site) -> None:
         """Write the Flash directory and a player page for every recovered movie."""

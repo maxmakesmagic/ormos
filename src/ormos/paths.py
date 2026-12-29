@@ -6,6 +6,7 @@ import unicodedata
 from collections.abc import Iterator
 from hashlib import sha256
 from pathlib import Path
+from typing import IO, NamedTuple
 
 SAFE_COMPONENT = re.compile(r"[A-Za-z0-9_~-][A-Za-z0-9._~-]*\Z")
 LEGACY_ASCII = frozenset(
@@ -61,18 +62,22 @@ def legacy_redirect_route(value: str) -> str:
     raise ValueError(f"Unsafe legacy archive route {value!r}")
 
 
-def site_file(root: Path, path: str) -> Path:
-    """Map a route to its HTML file below the site root."""
+def site_key(path: str) -> str:
+    """Map a route to its HTML filename relative to the site root."""
     normalized = (
         legacy_redirect_route(path)
         if isinstance(path, str) and path.startswith("/archive/")
         else route(path)
     )
     relative = normalized.lstrip("/")
-    candidate = root / relative
     if relative.endswith((".html", ".htm")):
-        return candidate
-    return candidate / "index.html"
+        return relative
+    return f"{relative}/index.html" if relative else "index.html"
+
+
+def site_file(root: Path, path: str) -> Path:
+    """Map a route to its HTML file below the site root."""
+    return root / site_key(path)
 
 
 def write_new(path: Path, value: str) -> None:
@@ -82,13 +87,36 @@ def write_new(path: Path, value: str) -> None:
         out.write(value)
 
 
-def write_html(path: Path, html: str, *, overwrite: bool = False) -> str:
-    """Return the digest of the exact bytes written for the search index."""
+class FileDigest(NamedTuple):
+    """Size and checksum of the published bytes."""
+
+    size: int
+    sha256: str
+
+    @classmethod
+    def of(cls, data: bytes) -> "FileDigest":
+        """Describe bytes that the builder already holds in memory."""
+        return cls(len(data), sha256(data).hexdigest())
+
+    @classmethod
+    def copy(cls, source: IO[bytes], destination: IO[bytes]) -> "FileDigest":
+        """Hash the stream during a copy, including a ZIP read or write."""
+        digest = sha256()
+        size = 0
+        while block := source.read(1024 * 1024):
+            destination.write(block)
+            digest.update(block)
+            size += len(block)
+        return cls(size, digest.hexdigest())
+
+
+def write_html(path: Path, html: str, *, overwrite: bool = False) -> FileDigest:
+    """Record the exact bytes written for search and deployment."""
     data = html.encode("utf-8")
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("wb" if overwrite else "xb") as out:
         out.write(data)
-    return sha256(data).hexdigest()
+    return FileDigest.of(data)
 
 
 def read_json_lines(path: Path) -> Iterator[dict]:

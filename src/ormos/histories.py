@@ -10,7 +10,7 @@ from pathlib import Path
 
 from .content import Document
 from .html import HISTORIES, render_template
-from .paths import site_file, write_html, write_new
+from .paths import FileDigest, site_file, write_html, write_new
 
 _ROW = re.compile(r"((?:news-(\d{4}-\d\d-\d\d)-)?b\d+)-(header|\d+)")
 
@@ -136,7 +136,7 @@ class _Transcript(HTMLParser):
 
 
 def _link_versions(
-    output: Path, versions: list[Document], html_digests: dict[str, str]
+    output: Path, versions: list[Document], html_digests: dict[str, FileDigest]
 ) -> None:
     """Compare adjacent captures after Markdown rendering, before search indexing."""
     versions.sort(key=lambda d: (d.history_day or date.max, d.path))
@@ -169,7 +169,7 @@ def _link_versions(
 
 
 def write_histories(
-    output: Path, documents: Collection[Document], html_digests: dict[str, str]
+    output: Path, documents: Collection[Document], html_digests: dict[str, FileDigest]
 ) -> None:
     """Index each history separately and compare only its timestamped revisions."""
     series: dict[str, list[Document]] = defaultdict(list)

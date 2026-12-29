@@ -2,6 +2,7 @@
 
 import json
 import logging
+import os
 from base64 import b64encode
 from collections.abc import Iterator
 from hashlib import md5, sha256
@@ -23,9 +24,9 @@ from ormos.deploy import (
     _deployment,
     main,
 )
-from ormos.paths import read_json_lines
+from ormos.paths import read_json_lines, write_html
 from ormos.r2_list import R2ListingError
-from ormos.upload_plan import SiteObject
+from ormos.upload_plan import BuildInventory, SiteObject
 
 if TYPE_CHECKING:
     from mypy_boto3_s3 import S3Client
@@ -56,6 +57,7 @@ class _FakeR2:
         with ZipFile(payload, "w") as archive:
             archive.writestr(INVENTORY, rows.getvalue())
         self.state = payload.getvalue()
+        self.state_reads = 0
         self.etag = '"state-0"'
         self.objects = {
             record.key: {
@@ -83,6 +85,7 @@ class _FakeR2:
     def get_object(self, *, Bucket: str, Key: str) -> dict[str, object]:
         """Return the saved deployment state."""
         assert (Bucket, Key) == (STATE_BUCKET, STATE_KEY)
+        self.state_reads += 1
         return {"ETag": self.etag, "Body": BytesIO(self.state)}
 
     def head_object(self, *, Bucket: str, Key: str) -> dict[str, object]:
@@ -174,13 +177,14 @@ class _FakeR2:
         output: Path,
         *,
         apply: bool,
+        inventory: Path | None = None,
         listing: "R2ObjectListing | None" = None,
     ) -> None:
         """Run the normal deployment entry point with this client."""
         deployment = R2Deployment(
             cast("S3Client", self), STATE_BUCKET, SITE_BUCKET, listing=listing
         )
-        deployment.run(site, output, apply=apply)
+        deployment.run(site, output, apply=apply, inventory=inventory)
 
 
 @pytest.fixture
@@ -209,6 +213,93 @@ def test_dry_plan_reports_removals_without_mutating_r2(
     assert [row["key"] for row in read_json_lines(output / REMOVED)] == [RESTORE, STALE]
     assert set(client.objects) == {KEEP, RESTORE, STALE}
     assert not (client.saved_states or client.deleted or client.uploaded)
+
+
+def test_generated_inventory_matches_scan_and_skips_unchanged_objects(
+    tmp_path: Path, archive: tuple[_FakeR2, Path]
+) -> None:
+    """Compare both plans and count R2 requests across a deploy and a repeat."""
+    client, site = archive
+    deployment = R2Deployment(client, STATE_BUCKET, SITE_BUCKET)
+    candidate = tmp_path / INVENTORY
+    updated = write_html(site / RESTORE, "café")
+    added = write_html(site / "new.html", "new")
+    BuildInventory(site).write(
+        candidate, {"/restore.html": updated, "/new.html": added}, {}
+    )
+    scan, dry, apply = (tmp_path / name for name in ("scan", "dry", "apply"))
+    deployment.run(site, scan, apply=False)
+    deployment.plan_inventory(candidate, dry)
+    assert client.state_reads == 2
+    assert not client.site_requests and not client.saved_states
+    deployment.run(site, apply, inventory=candidate, apply=True)
+    for name in (INVENTORY, UPLOAD, REMOVED):
+        assert (
+            (scan / name).read_bytes()
+            == (dry / name).read_bytes()
+            == (apply / name).read_bytes()
+        )
+    assert client.state_reads == 3
+    assert len(client.saved_states) == 2
+    assert sorted(client.uploaded) == ["new.html", RESTORE]
+    assert client.deleted == [STALE]
+    assert not any(key == KEEP for _, key in client.site_requests)
+
+    client.site_requests.clear()
+    deployment.run(site, tmp_path / "repeat", inventory=candidate, apply=True)
+    assert client.state_reads == 4
+    assert not client.site_requests
+    assert len(client.saved_states) == 2
+
+
+@pytest.mark.parametrize(
+    "change", ["omitted", "removed", "resized", "redirect", "symlink", "edited"]
+)
+def test_reject_mismatched_inventory_before_writing(
+    tmp_path: Path, archive: tuple[_FakeR2, Path], change: str
+) -> None:
+    """Never turn an incomplete inventory or unexpected file into a deletion."""
+    client, site = archive
+    candidate = tmp_path / INVENTORY
+    BuildInventory(site).write(candidate, {}, {})
+    if change == "omitted":
+        (site / RESTORE).write_text("extra")
+    elif change == "removed":
+        (site / KEEP).unlink()
+    elif change == "resized":
+        (site / KEEP).write_text("new size")
+    elif change == "redirect":
+        row = json.loads(candidate.read_bytes())
+        candidate.write_text(json.dumps({**row, "redirect": "/elsewhere"}))
+    elif change == "symlink":
+        (site / "link").symlink_to(site / KEEP)
+    candidate.touch()
+    if change == "edited":
+        updated = candidate.stat().st_mtime_ns + 1_000_000_000
+        os.utime(site / KEEP, ns=(updated, updated))
+    with pytest.raises(ValueError, match="inventory|Inventory|regular site file"):
+        client.run(site, tmp_path / "plan", apply=True, inventory=candidate)
+    assert not client.saved_states and not client.site_requests
+
+
+def test_inventory_alone_cannot_publish(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Require the local site even when an inventory is supplied."""
+    monkeypatch.setattr(
+        "sys.argv",
+        [
+            "ormos-deploy",
+            "--inventory",
+            str(tmp_path / INVENTORY),
+            "--output",
+            str(tmp_path / "plan"),
+            "--apply",
+        ],
+    )
+    with pytest.raises(SystemExit) as exit_info:
+        main()
+    assert exit_info.value.code == 2
 
 
 def test_apply_commits_a_deletion_only_deployment(
@@ -255,7 +346,9 @@ def test_apply_recovers_a_partial_delete_before_restoring_a_file(
     client.fail_deleting = None
     (site / RESTORE).write_text(RESTORE, encoding="utf-8")
     output = tmp_path / "retry-plan"
-    client.run(site, output, apply=True)
+    candidate = tmp_path / INVENTORY
+    BuildInventory(site).write(candidate, {}, {})
+    client.run(site, output, apply=True, inventory=candidate)
 
     assert [row["key"] for row in read_json_lines(output / UPLOAD)] == [RESTORE]
     assert client.uploaded == [RESTORE]

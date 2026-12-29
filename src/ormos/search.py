@@ -19,7 +19,7 @@ from tempfile import TemporaryDirectory
 from typing import TYPE_CHECKING, TypedDict
 from zipfile import BadZipFile, ZipFile
 
-from .paths import component, site_file, write_new
+from .paths import FileDigest, component, site_file, write_new
 
 if TYPE_CHECKING:
     from .content import Document
@@ -60,12 +60,14 @@ class SearchIndex:
         output: Path,
         cache: Path | None = None,
         *,
-        html_digests: Mapping[str, str] | None = None,
+        html_digests: Mapping[str, FileDigest] | None = None,
+        output_digests: dict[str, FileDigest] | None = None,
     ) -> None:
         """Use the site output directory and an optional cache for full-text shards."""
         self.output = output
         self.cache = cache
         self.html_digests = html_digests or {}
+        self.output_digests = output_digests
         self.binary = os.environ.get("ORMOS_PAGEFIND_BINARY")
         self.driver = (
             Path(__file__).with_name("pagefind.mjs").read_text(encoding="utf-8")
@@ -112,7 +114,8 @@ class SearchIndex:
 
     def _html_record(self, path: Path, document: Document) -> HTMLRecord:
         """Use the digest of the final page, including any history links or set layout."""
-        digest = self.html_digests.get(document.path)
+        written = self.html_digests.get(document.path)
+        digest = written.sha256 if written is not None else None
         if digest is None and self.cache is not None:
             # Callers can also index a directory rendered in a previous process.
             digest = sha256(path.read_bytes()).hexdigest()
@@ -381,9 +384,8 @@ class SearchIndex:
         digest.update(inputs.encode())
         return self.cache / f"{index.name}.zip", digest.digest()
 
-    @staticmethod
     def _restore_shard(
-        cache: Path, key: bytes, index: Path, count: int
+        self, cache: Path, key: bytes, index: Path, count: int
     ) -> list[str] | None:
         if not cache.is_file():
             return None
@@ -391,8 +393,25 @@ class SearchIndex:
             with ZipFile(cache) as archive:
                 if archive.comment != key:
                     return None
-                archive.extractall(index)
-            return SearchIndex._shard_languages(index, count)
+                restored = {}
+                if self.output_digests is None:
+                    archive.extractall(index)
+                else:
+                    prefix = index.relative_to(self.output).as_posix() + "/"
+                    for member in archive.infolist():
+                        # The cache writer stores only regular files below this shard.
+                        parts = [component(p) for p in member.filename.split("/")]
+                        path = index.joinpath(*parts)
+                        path.parent.mkdir(parents=True, exist_ok=True)
+                        with archive.open(member) as src, path.open("xb") as dst:
+                            restored[prefix + member.filename] = FileDigest.copy(
+                                src, dst
+                            )
+            languages = self._shard_languages(index, count)
+            if self.output_digests is not None:
+                # A failed restore is discarded before Pagefind rebuilds this shard.
+                self.output_digests.update(restored)
+            return languages
         except (
             BadZipFile,
             KeyError,
@@ -405,8 +424,7 @@ class SearchIndex:
             logger.warning("Could not restore Pagefind shard %s: %s", index.name, error)
             return None
 
-    @staticmethod
-    def _save_shard(cache: Path, key: bytes, index: Path) -> None:
+    def _save_shard(self, cache: Path, key: bytes, index: Path) -> None:
         try:
             cache.parent.mkdir(parents=True, exist_ok=True)
             with TemporaryDirectory(dir=cache.parent) as temp:
@@ -414,8 +432,16 @@ class SearchIndex:
                 with ZipFile(pending, "x") as archive:
                     archive.comment = key
                     for file in index.rglob("*"):
-                        if file.is_file():
-                            archive.write(file, file.relative_to(index))
+                        if not file.is_file():
+                            continue
+                        name = file.relative_to(index).as_posix()
+                        if self.output_digests is None:
+                            archive.write(file, name)
+                        else:
+                            with file.open("rb") as src, archive.open(name, "w") as dst:
+                                self.output_digests[
+                                    file.relative_to(self.output).as_posix()
+                                ] = FileDigest.copy(src, dst)
                 pending.replace(cache)
         except OSError as error:
             logger.warning("Could not save Pagefind shard %s: %s", index.name, error)

@@ -18,7 +18,7 @@ from .card_links import CardLinks
 from .content import Document
 from .flash import FlashReferences
 from .media_links import MediaLinks
-from .paths import site_file, write_html
+from .paths import FileDigest, site_file, write_html
 
 logger = logging.getLogger(__name__)
 _PACKAGE = Path(__file__).parent
@@ -123,7 +123,7 @@ class HtmlCache:
         key = sha256(self.shared + slot + blob).digest()
         return self.directory / slot[:1].hex() / f"{slot.hex()}.page", key
 
-    def restore(self, source: Path, output: Path) -> tuple[Document, str] | None:
+    def restore(self, source: Path, output: Path) -> tuple[Document, FileDigest] | None:
         """Write a verified hit into fresh output. Missing or damaged records are misses."""
         path, key = self._entry(source)
         try:
