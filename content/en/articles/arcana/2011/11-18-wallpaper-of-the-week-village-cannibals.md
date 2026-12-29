@@ -76,7 +76,7 @@ This week's wallpaper features Bud Cook's delicious [Village Cannibals](https://
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/6c/5c/6c5c5c80b38a8f7e8db862ad8047519740b277dbbac5f00c05090a053f3d1c18.jpg"><img alt="Village Cannibals" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/845_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/6c/5c/6c5c5c80b38a8f7e8db862ad8047519740b277dbbac5f00c05090a053f3d1c18.jpg"><img alt="Village Cannibals" src="https://i.ormos.uk/d7/69/d769b4fd1c39cd85b347ec3265d9ecb7386a0036227fa4f400fc98e530499111.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/02/04/0204eebaec0931b237c05ad5d3629969672cecabae9614378282b2f54e8afcd9.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/6c/5c/6c5c5c80b38a8f7e8db862ad8047519740b277dbbac5f00c05090a053f3d1c18.jpg">1280x960 pixels</a></li>

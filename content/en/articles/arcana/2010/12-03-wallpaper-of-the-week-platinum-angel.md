@@ -76,7 +76,7 @@ This week's wallpaper features Brom's [Platinum Angel](https://web.archive.org/w
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/f2/a3/f2a323523d40fb078ee2146ba6966503cb8612fcbd9069244ae6e1abb51ee04e.jpg"><img alt="Platinum Angel" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/595_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/f2/a3/f2a323523d40fb078ee2146ba6966503cb8612fcbd9069244ae6e1abb51ee04e.jpg"><img alt="Platinum Angel" src="https://i.ormos.uk/fc/1f/fc1f3c0b6a366a7bc6908859c0dc8ec343b3bfd332dd8f70727d7a2a4fcff4b5.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/56/ae/56ae8e63e4e45eb32408e4b558381b547d0c86e99773d6a5abeb38bc0eca2784.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/f2/a3/f2a323523d40fb078ee2146ba6966503cb8612fcbd9069244ae6e1abb51ee04e.jpg">1280x960 pixels</a></li>

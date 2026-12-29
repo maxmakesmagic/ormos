@@ -76,7 +76,7 @@ This week's wallpaper features James Paick's [Steel Hellkite](https://web.archiv
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/55/db/55db9224c9aa4058e4ada21cee9f6f91a29b9bff6f50c9a49eb60292ddfbb8c1.jpg"><img alt="Steel Hellkite" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/588_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/55/db/55db9224c9aa4058e4ada21cee9f6f91a29b9bff6f50c9a49eb60292ddfbb8c1.jpg"><img alt="Steel Hellkite" src="https://i.ormos.uk/5b/65/5b65c6e8b367b9bd5532654e7cd08cbc669b11fad8329a1cd2902bc63092b596.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/be/ab/beab24dc27ceddb0822b370c4d5ea83dd9da3a97e4f5dcbb57dbb5c503c7542b.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/55/db/55db9224c9aa4058e4ada21cee9f6f91a29b9bff6f50c9a49eb60292ddfbb8c1.jpg">1280x960 pixels</a></li>

@@ -76,7 +76,7 @@ This week's wallpaper features Franz Vohwinkel's [Myr Battlesphere](https://web.
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/6e/c9/6ec96e92633dc932e13bf1292a9ba1617b05819454224e187f927d7d494ff456.jpg"><img alt="Myr Battlesphere" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/550_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/6e/c9/6ec96e92633dc932e13bf1292a9ba1617b05819454224e187f927d7d494ff456.jpg"><img alt="Myr Battlesphere" src="https://i.ormos.uk/39/0a/390a8952326f3826b7355430cbb920b5334bb7c76517e50711ef3086dda0d4d4.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/c8/08/c808318830b20a97baae329e7005af55667094e3f62e1791db9db29031942598.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/6e/c9/6ec96e92633dc932e13bf1292a9ba1617b05819454224e187f927d7d494ff456.jpg">1280x960 pixels</a></li>

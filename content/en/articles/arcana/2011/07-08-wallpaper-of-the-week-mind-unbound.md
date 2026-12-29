@@ -76,7 +76,7 @@ This week's wallpaper features Jason Felix's head-explodingly good [Mind Unbound
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/83/ac/83ac4b1d40814e11a32b0e532b837efea06007b1502f761e9452c022b0d3017a.jpg"><img alt="Mind Unbound" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/750_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/83/ac/83ac4b1d40814e11a32b0e532b837efea06007b1502f761e9452c022b0d3017a.jpg"><img alt="Mind Unbound" src="https://i.ormos.uk/32/4d/324d6251a3107e0940d87080888bc21ef541e8807c663256bb7e6c302adf3ca8.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/da/cf/dacf2ca77bfb830e479717c94e0dc2c3cbcae5e96ebf564f5abf8cdc1e841e4a.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/83/ac/83ac4b1d40814e11a32b0e532b837efea06007b1502f761e9452c022b0d3017a.jpg">1280x960 pixels</a></li>

@@ -76,7 +76,7 @@ This week's Common Week wallpaper features a common. How's that for keeping to t
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/3e/fa/3efac9c676716705a923243254651192f934026c301bbbe8598d59aa07bf198f.jpg"><img alt="Banishment Decree" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/695_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/3e/fa/3efac9c676716705a923243254651192f934026c301bbbe8598d59aa07bf198f.jpg"><img alt="Banishment Decree" src="https://i.ormos.uk/ba/2e/ba2edfee87ae8d3feed8fd6e1d9a2e8b9218e9b458dc290579308817d27152b2.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/bb/2b/bb2bc511c9b099256010c3ca26b25707f931ec55351f2ff331b107088b743f3f.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/3e/fa/3efac9c676716705a923243254651192f934026c301bbbe8598d59aa07bf198f.jpg">1280x960 pixels</a></li>

@@ -76,7 +76,7 @@ This week's wallpaper features Eric Deschamps's malefic [Balefire Dragon](https:
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/bf/d4/bfd49796824eda75d453d737f01df8c7fc17ef44474adb96a7a2b87e56e67209.jpg"><img alt="Balefire Dragon" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/860_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/bf/d4/bfd49796824eda75d453d737f01df8c7fc17ef44474adb96a7a2b87e56e67209.jpg"><img alt="Balefire Dragon" src="https://i.ormos.uk/5d/af/5daf51b185aacb5a1a2f0b5a65a30c0b1739bdf38419b87779905589ea145251.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/94/ee/94ee05bebfe84e72472efe24d727b0cdb6aa6fce4bbc235ded0adfcab56a5b41.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/bf/d4/bfd49796824eda75d453d737f01df8c7fc17ef44474adb96a7a2b87e56e67209.jpg">1280x960 pixels</a></li>

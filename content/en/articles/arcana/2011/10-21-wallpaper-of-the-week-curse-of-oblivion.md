@@ -76,7 +76,7 @@ This week's wallpaper features Jana Schirmer and Johannes Voss's unforgettable [
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/7c/09/7c09a69e225bc46acd656a9bbc6073b2989838766329a2e1d55fb2df0024bd82.jpg"><img alt="Curse of Oblivion" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/825_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/7c/09/7c09a69e225bc46acd656a9bbc6073b2989838766329a2e1d55fb2df0024bd82.jpg"><img alt="Curse of Oblivion" src="https://i.ormos.uk/7e/9a/7e9af731f749e2b15d6cf98f8ca3aaa29282d990affeec6d4e2d9f948b53963b.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/bc/8b/bc8ba252ab17464ae4fbd732b05b84a0f5222c3752a4c7694fc31f8e0b551439.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/7c/09/7c09a69e225bc46acd656a9bbc6073b2989838766329a2e1d55fb2df0024bd82.jpg">1280x960 pixels</a></li>

@@ -76,7 +76,7 @@ This week's wallpaper features Svetlin Velinov's Mayor-on-his-day-off [Howlpack 
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/a4/1f/a41ffbfa48e95e603ec6000176bb4e79df4fbc33d931ec75303ef07e4d914542.jpg"><img alt="Howlpack Alpha" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/855_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/a4/1f/a41ffbfa48e95e603ec6000176bb4e79df4fbc33d931ec75303ef07e4d914542.jpg"><img alt="Howlpack Alpha" src="https://i.ormos.uk/96/5d/965d18a70ba66f558d6b03ab92103974b2b84aa34886cb96e2aa13025ba04171.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/a4/1f/a41ffbfa48e95e603ec6000176bb4e79df4fbc33d931ec75303ef07e4d914542.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/a4/1f/a41ffbfa48e95e603ec6000176bb4e79df4fbc33d931ec75303ef07e4d914542.jpg">1280x960 pixels</a></li>

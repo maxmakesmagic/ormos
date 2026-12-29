@@ -76,7 +76,7 @@ This week's wallpaper features Jason Chan's [Sunblast Angel](https://web.archive
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/f7/a0/f7a07610e681ce43aa9fe4e0c8e65e7b5bd0b28f46f9ae404dd00e6dd8e9e3c3.jpg"><img alt="Sunblast Angel" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/570_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/f7/a0/f7a07610e681ce43aa9fe4e0c8e65e7b5bd0b28f46f9ae404dd00e6dd8e9e3c3.jpg"><img alt="Sunblast Angel" src="https://i.ormos.uk/8a/2b/8a2b8d140766f226d300a790b5ff51c896981e5f4cbc31775b613358f27c9e93.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/ee/4c/ee4c6977cdb4e4af6382c573bef79d24b2ee7667b945e3014bd89280d67b1b6c.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/f7/a0/f7a07610e681ce43aa9fe4e0c8e65e7b5bd0b28f46f9ae404dd00e6dd8e9e3c3.jpg">1280x960 pixels</a></li>

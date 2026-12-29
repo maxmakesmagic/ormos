@@ -76,7 +76,7 @@ This week's wallpaper features Michael Komarck's planeswalking vampire **Sorin, 
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/cf/f2/cff2a75f362bc10b013a17e8623ed8a973fc04fae6b63e40519ac80271d49ef0.jpg"><img alt="Sorin, Lord of Innistrad" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/885_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/cf/f2/cff2a75f362bc10b013a17e8623ed8a973fc04fae6b63e40519ac80271d49ef0.jpg"><img alt="Sorin, Lord of Innistrad" src="https://i.ormos.uk/61/c4/61c4514e72559086544d221619bfe9fb13f679fc3dd00432fac3fc997a2f5f50.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/9d/a7/9da7ff75dd294c807c0f2325d216475c04c45fd23ae613fc2e2e000bd088ee6b.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/cf/f2/cff2a75f362bc10b013a17e8623ed8a973fc04fae6b63e40519ac80271d49ef0.jpg">1280x960 pixels</a></li>

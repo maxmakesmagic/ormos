@@ -76,7 +76,7 @@ This week's wallpaper features Greg Staples's [Archangel of Strife](/en/articles
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/3c/de/3cdec26cdbef4de4b135590b7bc3f2363edd0535d029ddbf45acf62bf2390833.jpg"><img alt="Archangel of Strife" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/725_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/3c/de/3cdec26cdbef4de4b135590b7bc3f2363edd0535d029ddbf45acf62bf2390833.jpg"><img alt="Archangel of Strife" src="https://i.ormos.uk/45/95/45955f0c91feaf263533179a10c63b582c3d3470f2b95e7c236c3f5f51cfedb1.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/bd/5b/bd5bdff49f0ffadce36886b2159658644ec22c1b887b72f5bd632507093535ed.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/3c/de/3cdec26cdbef4de4b135590b7bc3f2363edd0535d029ddbf45acf62bf2390833.jpg">1280x960 pixels</a></li>

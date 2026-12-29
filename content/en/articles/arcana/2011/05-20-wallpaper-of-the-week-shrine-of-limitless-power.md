@@ -76,7 +76,7 @@ This week's wallpaper features Min Yum's mighty statue of Karn: [Shrine of Limit
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/f4/7c/f47cf895a68c681d0e3536795cd669a7becc1bd9f59da00c917c80adeabd88cd.jpg"><img alt="Shrine of Limitless Power" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/715_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/f4/7c/f47cf895a68c681d0e3536795cd669a7becc1bd9f59da00c917c80adeabd88cd.jpg"><img alt="Shrine of Limitless Power" src="https://i.ormos.uk/5e/38/5e38eb0d3b0fd8501cb0e7cc271f5cd3816e4bec21a509edfa9751e283643489.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/63/b1/63b132711832983fe614cb0c7ffbf8b36aee113ae10681b0fd7560b1b75f9837.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/f4/7c/f47cf895a68c681d0e3536795cd669a7becc1bd9f59da00c917c80adeabd88cd.jpg">1280x960 pixels</a></li>

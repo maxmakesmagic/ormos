@@ -76,7 +76,7 @@ This week's wallpaper features one of the five suns of Mirrodin: Daniel Ljunggre
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/83/ba/83ba43d63a310d70678cfce09a5c33f060c77c0d182fe91e9cc2b3a96193e3ba.jpg"><img alt="Black Sun's Zenith" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/675_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/83/ba/83ba43d63a310d70678cfce09a5c33f060c77c0d182fe91e9cc2b3a96193e3ba.jpg"><img alt="Black Sun's Zenith" src="https://i.ormos.uk/95/12/9512f0d7589ea5841e2265b5bfb4b0cf8d2621bba062b1498543b85005d31c5c.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/6a/94/6a947bde209908810dc6fdfb574781b8b9bfc737cdc756cc3402b635cc556b9b.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/83/ba/83ba43d63a310d70678cfce09a5c33f060c77c0d182fe91e9cc2b3a96193e3ba.jpg">1280x960 pixels</a></li>

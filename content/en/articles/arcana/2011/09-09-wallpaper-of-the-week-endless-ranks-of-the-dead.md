@@ -76,7 +76,7 @@ This week's wallpaper features Ryan Yee's amazing Endless Ranks of the Dead, fro
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/38/29/38295bfa0f67b5a3bb4a046ffa400ee33113d8b973c916cbd1d1bb419bf9d50c.jpg"><img alt="Endless Ranks of the Dead" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/795_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/38/29/38295bfa0f67b5a3bb4a046ffa400ee33113d8b973c916cbd1d1bb419bf9d50c.jpg"><img alt="Endless Ranks of the Dead" src="https://i.ormos.uk/e0/b1/e0b187ee4acb048612826dda043f11832815bb603fa67e2f24908411addc74ee.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/3f/04/3f04aa9002fbca44414d345ea8690af6067041259be5ac18a7b8e070578f69ef.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/38/29/38295bfa0f67b5a3bb4a046ffa400ee33113d8b973c916cbd1d1bb419bf9d50c.jpg">1280x960 pixels</a></li>

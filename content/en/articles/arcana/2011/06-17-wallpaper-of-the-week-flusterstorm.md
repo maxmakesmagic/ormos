@@ -76,7 +76,7 @@ This week's wallpaper features Erica Yang's [Flusterstorm](/en/articles/feature/
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/bf/e1/bfe1b3d54b154c802cb15525d1daef0933a26bb4a8d0c653691a69d5502064b8.jpg"><img alt="Flusterstorm" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/735_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/bf/e1/bfe1b3d54b154c802cb15525d1daef0933a26bb4a8d0c653691a69d5502064b8.jpg"><img alt="Flusterstorm" src="https://i.ormos.uk/d6/bb/d6bbab4d4e7562a39df87bb12ac0ac9e087437135c7f9ff70b50399c2c09fa55.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/b9/fa/b9faebc5961c2db37f398f4c2e4f835b9e0a6830f79df322cd9425a1fdf1265e.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/bf/e1/bfe1b3d54b154c802cb15525d1daef0933a26bb4a8d0c653691a69d5502064b8.jpg">1280x960 pixels</a></li>

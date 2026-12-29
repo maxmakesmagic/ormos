@@ -76,7 +76,7 @@ This week's wallpaper features a well-known face thinking about some other well-
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/3a/ed/3aed1bd83c2e219babd3301176dcbff3381b738c61e7a0982486108c23d229ef.jpg"><img alt="Distant Memories" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/640_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/3a/ed/3aed1bd83c2e219babd3301176dcbff3381b738c61e7a0982486108c23d229ef.jpg"><img alt="Distant Memories" src="https://i.ormos.uk/7d/16/7d167f8e5757a71c9d0e01277f38cdc31e0206ddfb913e7a74909a4f5a3c9790.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/bc/e8/bce8b68d9516802ac50952bd8992eda9c443417912a79b7ddf9cc76b88bbf04c.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/3a/ed/3aed1bd83c2e219babd3301176dcbff3381b738c61e7a0982486108c23d229ef.jpg">1280x960 pixels</a></li>

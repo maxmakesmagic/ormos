@@ -76,7 +76,7 @@ This week's wallpaper features Aleksi Briclot's Tezzeret, Agent of Bolas artwork
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/15/8d/158d6969744bbb5a77b13ad07cb7dbe8fe53f99bace616672fd2cac669c66107.jpg"><img alt="Tezzeret, Agent of Bolas" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/630_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/15/8d/158d6969744bbb5a77b13ad07cb7dbe8fe53f99bace616672fd2cac669c66107.jpg"><img alt="Tezzeret, Agent of Bolas" src="https://i.ormos.uk/69/2f/692fb8f7ea35159e9c8ecb5905586e6a3d0e25720ee57f8b2fe7d66fc65d5f33.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/1a/46/1a46975af836366600a460aac36c68f8974c55597c790de18ca2f178b9f51f1f.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/15/8d/158d6969744bbb5a77b13ad07cb7dbe8fe53f99bace616672fd2cac669c66107.jpg">1280x960 pixels</a></li>
@@ -85,7 +85,7 @@ This week's wallpaper features Aleksi Briclot's Tezzeret, Agent of Bolas artwork
       <li><a href="https://i.ormos.uk/ba/48/ba48acb86492f1459e15a5b5a2480446ec0426e2c67c99689d0bf91b762f97e0.jpg">320x480 pixels (iPhone)</a></li>
     </ul>
   </figure>
-  <figure><img alt="Tezzeret, Agent of Bolas" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/products/mbs/g77jcee1z4_en.jpg"></figure>
+  <figure><img alt="Tezzeret, Agent of Bolas" src="https://i.ormos.uk/26/fc/26fcb40966f61d5fdace0b80626cae3625570ff86dab5c1c59ed89e82099e8a1.jpg"></figure>
 </div>
 
   

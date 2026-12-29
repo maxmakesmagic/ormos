@@ -76,7 +76,7 @@ This week's wallpaper features Jaime Jones's riotous [Rally the Peasants](https:
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/98/26/9826abaed1be5de8ef4d31f353b41ef2d42f906810afd7b11a06a3778aca4c19.jpg"><img alt="Rally the Peasants" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/840_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/98/26/9826abaed1be5de8ef4d31f353b41ef2d42f906810afd7b11a06a3778aca4c19.jpg"><img alt="Rally the Peasants" src="https://i.ormos.uk/f1/b0/f1b076256359adddb2af5de130f4128e8eec3eadc4d5157a70bae4b34cd383a8.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/a5/62/a562796dac54e7ce6104943705643405510d4412990f9d3f7bcc3ed70723faa6.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/98/26/9826abaed1be5de8ef4d31f353b41ef2d42f906810afd7b11a06a3778aca4c19.jpg">1280x960 pixels</a></li>

@@ -76,7 +76,7 @@ This week's wallpaper features a blast from the past: John Avon's [Scent of Nigh
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/19/ef/19ef14a63f4e3a7fc372e467c31089e98a9f0e638b528cb6aced45d3006d81d2.jpg"><img alt="Scent of Nightshade" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/690_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/19/ef/19ef14a63f4e3a7fc372e467c31089e98a9f0e638b528cb6aced45d3006d81d2.jpg"><img alt="Scent of Nightshade" src="https://i.ormos.uk/c8/4d/c84d5a9a2f9db77ef2de83d97828ae9ca5aad0497b65611ddb1491610adeffd2.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/85/e6/85e6b4c82903692c5f8c5d6a67bedd67437e1c037e431aba5312ef505909fbff.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/19/ef/19ef14a63f4e3a7fc372e467c31089e98a9f0e638b528cb6aced45d3006d81d2.jpg">1280x960 pixels</a></li>

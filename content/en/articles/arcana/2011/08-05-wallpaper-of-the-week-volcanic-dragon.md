@@ -76,7 +76,7 @@ This week's wallpaper features Chris Rahn's terrific [Volcanic Dragon](https://w
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/b6/dd/b6dd4167307a34a77925a3028b476efb87433a2ac27b2627480ebec0dac9f81c.jpg"><img alt="Volcanic Dragon" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/770_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/b6/dd/b6dd4167307a34a77925a3028b476efb87433a2ac27b2627480ebec0dac9f81c.jpg"><img alt="Volcanic Dragon" src="https://i.ormos.uk/99/a6/99a691507e991de0f18fe31d6deb72575a985df7460307b53109af3377a26a78.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/35/c0/35c00275e51cc00b79ed3907ae7c5d671f0464004caa793ca74d3157e9a8d776.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/b6/dd/b6dd4167307a34a77925a3028b476efb87433a2ac27b2627480ebec0dac9f81c.jpg">1280x960 pixels</a></li>

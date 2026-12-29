@@ -76,7 +76,7 @@ This week's wallpaper features Vincent Proce's [Sundial of the Infinite](https:/
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/d1/d2/d1d248af15d1c3ba610796106fe7298a2020c2bb375b351cdaaa4c8f4741ff39.jpg"><img alt="Sundial of the Infinite" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/785_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/d1/d2/d1d248af15d1c3ba610796106fe7298a2020c2bb375b351cdaaa4c8f4741ff39.jpg"><img alt="Sundial of the Infinite" src="https://i.ormos.uk/89/9a/899a87e9b8503bcb450857282f4b52a801871d95001ba804c403bf374195c593.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/d6/b9/d6b93d2e743acc222b9351ed04d6b6c4178a6c3921ce7f56abce9ab93c0de17a.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/d1/d2/d1d248af15d1c3ba610796106fe7298a2020c2bb375b351cdaaa4c8f4741ff39.jpg">1280x960 pixels</a></li>

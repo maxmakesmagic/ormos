@@ -76,7 +76,7 @@ This week's wallpaper features Raymond Swanland's surge of storm-like war, [Wars
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/36/4b/364b60f09c2f6a7abb8508f553e2c49e5c87f7bb8f26ff092ec603572b00d56c.jpg"><img alt="Warstorm Surge" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/765_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/36/4b/364b60f09c2f6a7abb8508f553e2c49e5c87f7bb8f26ff092ec603572b00d56c.jpg"><img alt="Warstorm Surge" src="https://i.ormos.uk/ed/8d/ed8df9a3d221246aa29a1c4a7b70b6b665b39a0a4ed412605a7c2735046a35e3.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/36/4b/364b60f09c2f6a7abb8508f553e2c49e5c87f7bb8f26ff092ec603572b00d56c.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/36/4b/364b60f09c2f6a7abb8508f553e2c49e5c87f7bb8f26ff092ec603572b00d56c.jpg">1280x960 pixels</a></li>

@@ -76,7 +76,7 @@ This week's wallpaper features Aleksi Briclot's [Carnifex Demon](https://web.arc
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/64/90/64904d8153c5365354e35a6e72932b6dd59562051f74acf6ed8d48505bd246d9.jpg"><img alt="Carnifex Demon" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/565_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/64/90/64904d8153c5365354e35a6e72932b6dd59562051f74acf6ed8d48505bd246d9.jpg"><img alt="Carnifex Demon" src="https://i.ormos.uk/7a/b9/7ab9cbcdc8c2359848b79d159755efe46e4c898c4db37522d5ae8a9fb87da933.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/16/b8/16b89873ea26edee82b40e12758cb369b2976be71f3ffeb2f9e300290f564048.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/64/90/64904d8153c5365354e35a6e72932b6dd59562051f74acf6ed8d48505bd246d9.jpg">1280x960 pixels</a></li>

@@ -76,7 +76,7 @@ This week's wallpaper features Christopher Moeller's [Chain Lightning](https://w
 
 <div class="archive-wallpaper">
   <figure>
-    <a href="https://i.ormos.uk/55/df/55df68b151bfbe9984b3c092ef070ca416c527b081ecf04a7484c4af662bc24f.jpg"><img alt="Chain Lightning" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/585_thumb.jpg"></a>
+    <a href="https://i.ormos.uk/55/df/55df68b151bfbe9984b3c092ef070ca416c527b081ecf04a7484c4af662bc24f.jpg"><img alt="Chain Lightning" src="https://i.ormos.uk/0e/0e/0e0e17ce9a8d410067b0aadc4a46ce9c4e2d9bd5b7364f1138bc8b891a8a2fec.jpg"></a>
     <ul>
       <li><a href="https://i.ormos.uk/40/e5/40e5003399d69b4c1ce23d4164347cd2d34e0ad4bdb2ef68550220faf13607c5.jpg">1024x768 pixels</a></li>
       <li><a href="https://i.ormos.uk/55/df/55df68b151bfbe9984b3c092ef070ca416c527b081ecf04a7484c4af662bc24f.jpg">1280x960 pixels</a></li>
